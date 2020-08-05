@@ -13,9 +13,15 @@ To create a table
 
 `public void createTable(String statementToExecute)`
 
-To return a ResultSet(Data) from database
+To return a CompleteableFuture<ResultSet> from database
 
-`public ResultSet getData(String path)`
+`public CompletableFuture<ResultSet> getResult(String path)`
+
+To use it call this method
+
+`getResult(path).thenAccept(result ->{
+            //Code here
+        });`
 
 To set data
 
