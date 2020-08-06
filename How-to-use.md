@@ -19,3 +19,5 @@ To use it call this method
             //Code here
         });`
 
+The CompletableFuture method,waits till the database sent the result back,this way the thread won't be locked in case of overload or errors.
+
